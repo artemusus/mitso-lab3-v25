@@ -16,3 +16,7 @@ env/
 
 # Файлы Windows
 Thumbs.db
+
+# Переменные окружения
+.env
+*.env
