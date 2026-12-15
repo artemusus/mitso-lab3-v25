@@ -1,0 +1,18 @@
+# Настройки PyCharm
+.idea/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Файлы macOS
+.DS_Store
+
+# Файлы Windows
+Thumbs.db
